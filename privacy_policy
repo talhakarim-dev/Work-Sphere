@@ -1,0 +1,4 @@
+This application is developed for human resource management (HRM) in offices.
+This application will require internet access.
+All the data entered in this app will be synced with Firebase, which is database provided by Google.
+The data visibility to office management is set by respective offices. Please consult your HR (or higher management) as how they have configured this.
